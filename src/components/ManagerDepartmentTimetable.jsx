@@ -967,9 +967,11 @@ function shareTimetableOnWhatsApp() {
 
      <div className="info-row">
 
-  <span>
-    {employees.length}{" "}dipendenti
-  </span>
+  {isManager && (
+    <span>
+      {employees.length}{" "}dipendenti
+    </span>
+  )}
 
   <span>
     Vista settimanale
